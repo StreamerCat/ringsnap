@@ -15,7 +15,7 @@ jobs:
   pr-gate:
     if: github.event_name == 'pull_request'
     timeout-minutes: 15
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       PLAYWRIGHT_BASE_URL: http://127.0.0.1:4173
 
@@ -55,7 +55,7 @@ jobs:
   gtm-gate:
     if: github.event_name != 'pull_request'
     timeout-minutes: 20
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     env:
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
