@@ -1,5 +1,5 @@
 # RingSnap Robots.txt
-# Last updated: 2026-09-01
+# Last updated: 2026-12-02
 # https://getringsnap.com
 
 # Allow all major search engines full access to marketing pages
@@ -113,6 +113,66 @@ Disallow: /api/
 Disallow: /settings/
 
 User-agent: Google-Extended
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /api/
+Disallow: /settings/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /api/
+Disallow: /settings/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /api/
+Disallow: /settings/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /api/
+Disallow: /settings/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /api/
+Disallow: /settings/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /api/
+Disallow: /settings/
+
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /dashboard
 Disallow: /dashboard/

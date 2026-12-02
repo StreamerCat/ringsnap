@@ -68,7 +68,7 @@ const Index = () => {
         "name": "Night & Weekend Plan",
         "price": "59",
         "priceCurrency": "USD",
-        "priceValidUntil": "2026-12-31",
+        "priceValidUntil": "2027-12-31",
         "availability": "https://schema.org/InStock"
       },
       {
@@ -76,7 +76,7 @@ const Index = () => {
         "name": "Lite Plan",
         "price": "129",
         "priceCurrency": "USD",
-        "priceValidUntil": "2026-12-31",
+        "priceValidUntil": "2027-12-31",
         "availability": "https://schema.org/InStock"
       },
       {
@@ -84,7 +84,7 @@ const Index = () => {
         "name": "Core Plan",
         "price": "229",
         "priceCurrency": "USD",
-        "priceValidUntil": "2026-12-31",
+        "priceValidUntil": "2027-12-31",
         "availability": "https://schema.org/InStock"
       },
       {
@@ -92,7 +92,7 @@ const Index = () => {
         "name": "Pro Plan",
         "price": "449",
         "priceCurrency": "USD",
-        "priceValidUntil": "2026-12-31",
+        "priceValidUntil": "2027-12-31",
         "availability": "https://schema.org/InStock"
       }
     ],
