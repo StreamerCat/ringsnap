@@ -392,6 +392,17 @@ function startLocalServer() {
     }
 
     if (!stat) {
+      // Netlify Pretty URLs: /pricing is served from pricing.html
+      const flat = join(DIST_DIR, `${decodeURIComponent(req.url).replace(/\/+$/, '')}.html`);
+      try {
+        if (flat.startsWith(DIST_DIR) && statSync(flat).isFile()) {
+          candidate = flat;
+          stat = statSync(flat);
+        }
+      } catch {}
+    }
+
+    if (!stat) {
       // SPA fallback (matches `/*  /index.html  200`)
       candidate = join(DIST_DIR, 'index.html');
       try {
