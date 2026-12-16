@@ -104,19 +104,18 @@ async function prerenderRoute(browser, route) {
         // Add data-prerendered attribute to indicate this page was prerendered
         html = html.replace('<html', '<html data-prerendered="true"');
 
-        // Determine output path
-        const outputDir = route === '/'
-            ? DIST_DIR
-            : join(DIST_DIR, route);
-
+        // Determine output path.
+        // Non-root routes are written as flat files (dist/pricing.html), not
+        // dist/pricing/index.html. Netlify Pretty URLs serve /pricing straight
+        // from pricing.html with a 200, while a directory index makes Netlify
+        // 301 /pricing to /pricing/. That redirect put every sitemap URL and
+        // every canonical tag behind a 3XX.
         const outputPath = route === '/'
             ? join(DIST_DIR, 'index.html')
-            : join(outputDir, 'index.html');
+            : join(DIST_DIR, `${route.replace(/\/+$/, '')}.html`);
 
-        // Create directory if needed
-        if (route !== '/') {
-            mkdirSync(outputDir, { recursive: true });
-        }
+        // Create the parent directory if needed (e.g. dist/compare/ for nested routes)
+        mkdirSync(dirname(outputPath), { recursive: true });
 
         // Write the prerendered HTML
         writeFileSync(outputPath, html);
