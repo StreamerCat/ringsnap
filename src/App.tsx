@@ -6,7 +6,6 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-route
 import { lazy, Suspense, useEffect } from "react";
 import { useRouteTracking } from "@/lib/analytics";
 import { Loader2 } from "lucide-react";
-import * as Sentry from "@sentry/react";
 
 import { withAuthGuard } from "@/lib/auth/useUser";
 import { ErrorBoundary } from "@/components/ErrorBoundary";

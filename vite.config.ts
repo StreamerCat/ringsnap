@@ -21,25 +21,23 @@ export default defineConfig(({ mode }) => ({
     sourcemap: 'hidden',
     rollupOptions: {
       output: {
-        manualChunks: {
+        // Function form on purpose. The object form pulled shared helpers
+        // (clsx, react, @stripe/stripe-js) into feature chunks, which made the
+        // entry statically import charts, stripe and analytics on every page
+        // and injected js.stripe.com on the homepage. Recharts, Stripe, Vapi,
+        // PostHog and Sentry now split naturally along React.lazy routes and
+        // dynamic imports.
+        manualChunks(id: string) {
+          if (!id.includes('node_modules')) return undefined;
           // Core React runtime — always needed
-          vendor: ['react', 'react-dom', 'react-router-dom'],
+          if (/node_modules\/(react|react-dom|react-router|react-router-dom|scheduler)\//.test(id)) {
+            return 'vendor';
+          }
           // Only Radix primitives mounted at app root (Toaster, TooltipProvider).
-          // Other primitives (dialog, tabs, accordion, dropdown-menu, select) are
-          // only used inside route-level components and code-split naturally
-          // via React.lazy boundaries in App.tsx.
-          ui: [
-            '@radix-ui/react-toast',
-            '@radix-ui/react-tooltip',
-          ],
-          // Charting — only loaded by dashboard/analytics pages
-          charts: ['recharts'],
-          // Stripe — only loaded by billing/upgrade pages
-          stripe: ['@stripe/react-stripe-js', '@stripe/stripe-js'],
-          // Analytics/observability — defer parse until after page loads
-          analytics: ['posthog-js', '@sentry/react'],
-          // Vapi voice SDK — only loaded on specific pages
-          vapi: ['@vapi-ai/web'],
+          if (/node_modules\/@radix-ui\/react-(toast|tooltip)\//.test(id)) {
+            return 'ui';
+          }
+          return undefined;
         },
         // Include source maps in separate files (not inline) for Sentry upload
         sourcemapExcludeSources: false,

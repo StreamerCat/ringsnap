@@ -175,16 +175,30 @@ export function VapiChatWidget() {
         const events = ['pointerdown', 'keydown', 'touchstart', 'scroll'] as const;
         events.forEach((eventName) => window.addEventListener(eventName, startLoad, { once: true, passive: true }));
 
-        if ('requestIdleCallback' in window) {
-            (window as Window & { requestIdleCallback: (callback: () => void, options?: { timeout: number }) => number })
-                .requestIdleCallback(startLoad, { timeout: 2500 });
+        // Without user intent, wait until the page has fully loaded and then a
+        // few more seconds, so the ~300 KB voice SDK stays out of first paint
+        // and time-to-interactive. Any scroll, tap or key press loads it at once.
+        const scheduleIdleLoad = () => {
+            idleTimer = window.setTimeout(() => {
+                if ('requestIdleCallback' in window) {
+                    (window as Window & { requestIdleCallback: (callback: () => void, options?: { timeout: number }) => number })
+                        .requestIdleCallback(startLoad, { timeout: 2000 });
+                } else {
+                    startLoad();
+                }
+            }, 5000);
+        };
+
+        if (document.readyState === 'complete') {
+            scheduleIdleLoad();
         } else {
-            idleTimer = window.setTimeout(startLoad, 2500);
+            window.addEventListener('load', scheduleIdleLoad, { once: true });
         }
 
         return () => {
             isCancelled = true;
             events.forEach((eventName) => window.removeEventListener(eventName, startLoad));
+            window.removeEventListener('load', scheduleIdleLoad);
             if (idleTimer) {
                 window.clearTimeout(idleTimer);
             }
