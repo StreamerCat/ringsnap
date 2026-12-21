@@ -20,8 +20,12 @@ export const VoiceDemoWidget = () => {
   const [vapiConfig, setVapiConfig] = useState<{ publicKey: string; assistantId: string } | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const vapiRef = useRef<Vapi | null>(null);
+  // False once the widget unmounts. The SDK is imported on the first press, so
+  // a visitor can leave before it arrives; nothing must start a call after that.
+  const isMountedRef = useRef(true);
 
   useEffect(() => {
+    isMountedRef.current = true;
     const loadVapiConfig = async (retryCount = 0) => {
       try {
         setDemoState('initializing');
@@ -118,13 +122,15 @@ export const VoiceDemoWidget = () => {
     loadVapiConfig();
 
     return () => {
+      isMountedRef.current = false;
       vapiRef.current?.stop();
     };
   }, []);
 
-  const getClient = async (publicKey: string): Promise<Vapi> => {
+  const getClient = async (publicKey: string): Promise<Vapi | null> => {
     if (vapiRef.current) return vapiRef.current;
     const { default: VapiClient } = await import("@vapi-ai/web");
+    if (!isMountedRef.current) return null;
     const client = new VapiClient(publicKey);
     console.log('[Voice Demo] Client initialized');
 
@@ -189,7 +195,13 @@ export const VoiceDemoWidget = () => {
     setErrorMessage(null);
     try {
       const client = await getClient(vapiConfig.publicKey);
+      if (!client || !isMountedRef.current) return;
       await client.start(vapiConfig.assistantId);
+      // If the visitor left while the call was being set up, end it.
+      if (!isMountedRef.current) {
+        client.stop();
+        return;
+      }
       console.log('[Voice Demo] Call start request sent');
     } catch (error) {
       console.error('[Voice Demo] Failed to start call:', error);
