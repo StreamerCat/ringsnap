@@ -16,12 +16,12 @@ const BurstPipeCallScript = () => (
     <ResourceLayout
         title="Burst Pipe Call Script for Plumbers (Free Template) | RingSnap"
         metaDescription="Free burst pipe phone script for plumbing dispatchers. Walk callers through shutoff, assess damage scope, and dispatch your crew fast. Copy, paste, and use today."
-        canonical="/resources/burst-pipe-call-script/"
+        canonical="/resources/burst-pipe-call-script"
         keywords="burst pipe call script, burst pipe phone script, plumbing emergency script, burst pipe dispatch"
         breadcrumbs={[
             { label: "Home", href: "/" },
-            { label: "Resources", href: "/resources/" },
-            { label: "Plumbing Scripts", href: "/resources/plumbing-dispatcher-script-template/" },
+            { label: "Resources", href: "/resources" },
+            { label: "Plumbing Scripts", href: "/resources/plumbing-dispatcher-script-template" },
             { label: "Burst Pipe Call Script" },
         ]}
         toc={[
@@ -124,9 +124,9 @@ Our plumber will call you about 15 minutes before arrival. We'll get this taken 
 
         <RelatedResources
             resources={[
-                { title: "Plumbing Dispatcher Script Template", description: "Complete plumbing scripts, benchmarks, and checklists.", href: "/resources/plumbing-dispatcher-script-template/", tag: "Pillar" },
-                { title: "Sewer Backup Call Script", description: "Handle sewer backup emergencies with safety-first triage.", href: "/resources/sewer-backup-call-script/", tag: "Plumbing" },
-                { title: "Missed Call Revenue Calculator", description: "See how much revenue you lose from missed emergency calls.", href: "/resources/missed-call-revenue-calculator/", tag: "Calculator" },
+                { title: "Plumbing Dispatcher Script Template", description: "Complete plumbing scripts, benchmarks, and checklists.", href: "/resources/plumbing-dispatcher-script-template", tag: "Pillar" },
+                { title: "Sewer Backup Call Script", description: "Handle sewer backup emergencies with safety-first triage.", href: "/resources/sewer-backup-call-script", tag: "Plumbing" },
+                { title: "Missed Call Revenue Calculator", description: "See how much revenue you lose from missed emergency calls.", href: "/resources/missed-call-revenue-calculator", tag: "Calculator" },
             ]}
         />
     </ResourceLayout>

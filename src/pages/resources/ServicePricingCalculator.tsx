@@ -31,11 +31,11 @@ const ServicePricingCalculator = () => {
         <ResourceLayout
             title="Service Pricing & Profit Calculator for Contractors | RingSnap"
             metaDescription="Free service pricing calculator for contractors. Calculate profitable pricing using your labor rate, margin target, materials, and trip charges. HVAC, plumbing, electrical."
-            canonical="/resources/service-pricing-calculator/"
+            canonical="/resources/service-pricing-calculator"
             keywords="service pricing calculator contractor, plumber pricing calculator, hvac pricing calculator, contractor profit calculator, service call pricing"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Resources", href: "/resources/" },
+                { label: "Resources", href: "/resources" },
                 { label: "Service Pricing Calculator" },
             ]}
             toc={[
@@ -153,9 +153,9 @@ const ServicePricingCalculator = () => {
 
             <RelatedResources
                 resources={[
-                    { title: "Missed Call Revenue Calculator", description: "See how much revenue you lose from unanswered calls.", href: "/resources/missed-call-revenue-calculator/", tag: "Calculator" },
-                    { title: "Increase Average Ticket Planner", description: "Grow your average job value with upsell strategies.", href: "/resources/increase-average-ticket/", tag: "Calculator" },
-                    { title: "HVAC Price Shopper Script", description: "Handle price shoppers without leading with price.", href: "/resources/hvac-price-shopper-phone-script/", tag: "HVAC" },
+                    { title: "Missed Call Revenue Calculator", description: "See how much revenue you lose from unanswered calls.", href: "/resources/missed-call-revenue-calculator", tag: "Calculator" },
+                    { title: "Increase Average Ticket Planner", description: "Grow your average job value with upsell strategies.", href: "/resources/increase-average-ticket", tag: "Calculator" },
+                    { title: "HVAC Price Shopper Script", description: "Handle price shoppers without leading with price.", href: "/resources/hvac-price-shopper-phone-script", tag: "HVAC" },
                 ]}
             />
         </ResourceLayout>

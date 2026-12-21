@@ -74,11 +74,11 @@ const HvacDispatcherScript = () => {
         <ResourceLayout
             title="HVAC Dispatcher Script Template + Call Intake Checklist (2026) | RingSnap"
             metaDescription="Free copy/paste HVAC dispatcher scripts for booking calls, handling price shoppers, after-hours coverage, and emergency triage. Includes call intake checklist and benchmarks."
-            canonical="/resources/hvac-dispatcher-script-template/"
+            canonical="/resources/hvac-dispatcher-script-template"
             keywords="hvac dispatcher script template, hvac call booking script, hvac call scripts, hvac call intake checklist, after hours hvac answering script, hvac phone answering script, hvac price shopper script, hvac emergency call script, hvac booking rate, hvac missed calls"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Resources", href: "/resources/" },
+                { label: "Resources", href: "/resources" },
                 { label: "HVAC Dispatcher Script Template" },
             ]}
             toc={toc}
@@ -237,7 +237,7 @@ I have availability [today/tomorrow]. Would you like me to get you on the schedu
 [If they hesitate: "No pressure at all. I'll send you our details so you have them when you're ready. Can I get your email?"]`}
                 />
                 <p className="text-muted-foreground leading-relaxed mt-4">
-                    For a deeper dive on price shopper strategies, see our dedicated <Link to="/resources/hvac-price-shopper-phone-script/" className="text-primary hover:underline">HVAC Price Shopper Phone Script</Link> guide.
+                    For a deeper dive on price shopper strategies, see our dedicated <Link to="/resources/hvac-price-shopper-phone-script" className="text-primary hover:underline">HVAC Price Shopper Phone Script</Link> guide.
                 </p>
             </section>
 
@@ -275,7 +275,7 @@ Great, I've got you down for [first available]. Someone from our team will confi
 Thanks for calling [Company Name]. We appreciate your patience!"`}
                 />
                 <p className="text-muted-foreground leading-relaxed mt-4">
-                    For more detail on after-hours coverage, see our <Link to="/resources/hvac-after-hours-answering-script/" className="text-primary hover:underline">HVAC After-Hours Answering Script</Link> guide.
+                    For more detail on after-hours coverage, see our <Link to="/resources/hvac-after-hours-answering-script" className="text-primary hover:underline">HVAC After-Hours Answering Script</Link> guide.
                 </p>
             </section>
 
@@ -335,7 +335,7 @@ Thanks for calling [Company Name]. We appreciate your patience!"`}
                 </div>
                 <p className="text-muted-foreground leading-relaxed">
                     That's over $160K in annual revenue from calls that simply went unanswered. Run your own numbers with our{" "}
-                    <Link to="/resources/missed-call-revenue-calculator/" className="text-primary hover:underline">
+                    <Link to="/resources/missed-call-revenue-calculator" className="text-primary hover:underline">
                         Missed Call Revenue Calculator
                     </Link>.
                 </p>
@@ -383,19 +383,19 @@ Thanks for calling [Company Name]. We appreciate your patience!"`}
                     {
                         title: "HVAC After-Hours Answering Script",
                         description: "Complete after-hours script with emergency triage and overnight booking.",
-                        href: "/resources/hvac-after-hours-answering-script/",
+                        href: "/resources/hvac-after-hours-answering-script",
                         tag: "HVAC",
                     },
                     {
                         title: "HVAC Price Shopper Phone Script",
                         description: "Turn price shoppers into booked appointments with value-first conversations.",
-                        href: "/resources/hvac-price-shopper-phone-script/",
+                        href: "/resources/hvac-price-shopper-phone-script",
                         tag: "HVAC",
                     },
                     {
                         title: "Missed Call Revenue Calculator",
                         description: "Calculate exactly how much your shop loses from unanswered calls.",
-                        href: "/resources/missed-call-revenue-calculator/",
+                        href: "/resources/missed-call-revenue-calculator",
                         tag: "Calculator",
                     },
                 ]}

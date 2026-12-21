@@ -15,12 +15,12 @@ const DrainCleaningUpsellScript = () => (
     <ResourceLayout
         title="Drain Cleaning Upsell Script for Plumbers (Free Template) | RingSnap"
         metaDescription="Free drain cleaning upsell scripts for plumbers. Turn basic drain clearings into full-value visits with camera inspections, maintenance plans, and line treatments."
-        canonical="/resources/drain-cleaning-upsell-script/"
+        canonical="/resources/drain-cleaning-upsell-script"
         keywords="drain cleaning upsell script, drain cleaning booking script, plumber upsell script, camera inspection upsell, drain cleaning revenue"
         breadcrumbs={[
             { label: "Home", href: "/" },
-            { label: "Resources", href: "/resources/" },
-            { label: "Plumbing Scripts", href: "/resources/plumbing-dispatcher-script-template/" },
+            { label: "Resources", href: "/resources" },
+            { label: "Plumbing Scripts", href: "/resources/plumbing-dispatcher-script-template" },
             { label: "Drain Cleaning Upsell Script" },
         ]}
         toc={[
@@ -134,9 +134,9 @@ What would you like to do?"`}
 
         <RelatedResources
             resources={[
-                { title: "Plumbing Dispatcher Script Template", description: "All plumbing scripts and intake checklists.", href: "/resources/plumbing-dispatcher-script-template/", tag: "Pillar" },
-                { title: "Increase Average Ticket Planner", description: "Plan upsell strategies and revenue growth by trade.", href: "/resources/increase-average-ticket/", tag: "Calculator" },
-                { title: "Service Pricing Calculator", description: "Build profitable pricing for drain cleaning services.", href: "/resources/service-pricing-calculator/", tag: "Calculator" },
+                { title: "Plumbing Dispatcher Script Template", description: "All plumbing scripts and intake checklists.", href: "/resources/plumbing-dispatcher-script-template", tag: "Pillar" },
+                { title: "Increase Average Ticket Planner", description: "Plan upsell strategies and revenue growth by trade.", href: "/resources/increase-average-ticket", tag: "Calculator" },
+                { title: "Service Pricing Calculator", description: "Build profitable pricing for drain cleaning services.", href: "/resources/service-pricing-calculator", tag: "Calculator" },
             ]}
         />
     </ResourceLayout>

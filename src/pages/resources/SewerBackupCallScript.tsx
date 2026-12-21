@@ -16,12 +16,12 @@ const SewerBackupCallScript = () => (
     <ResourceLayout
         title="Sewer Backup Call Script for Plumbers (Free Template) | RingSnap"
         metaDescription="Free sewer backup phone script for plumbing dispatchers. Safety-first triage, health hazard guidance, and fast dispatch. Copy, paste, and start using today."
-        canonical="/resources/sewer-backup-call-script/"
+        canonical="/resources/sewer-backup-call-script"
         keywords="sewer backup call script, sewer backup phone script, plumbing sewer emergency script, sewer backup dispatch"
         breadcrumbs={[
             { label: "Home", href: "/" },
-            { label: "Resources", href: "/resources/" },
-            { label: "Plumbing Scripts", href: "/resources/plumbing-dispatcher-script-template/" },
+            { label: "Resources", href: "/resources" },
+            { label: "Plumbing Scripts", href: "/resources/plumbing-dispatcher-script-template" },
             { label: "Sewer Backup Call Script" },
         ]}
         toc={[
@@ -121,9 +121,9 @@ Our plumber will call you about 15 minutes before arrival. Is there anything els
 
         <RelatedResources
             resources={[
-                { title: "Plumbing Dispatcher Script Template", description: "All plumbing scripts, benchmarks, and intake checklists.", href: "/resources/plumbing-dispatcher-script-template/", tag: "Pillar" },
-                { title: "Burst Pipe Call Script", description: "Emergency script for burst pipes with shutoff guidance.", href: "/resources/burst-pipe-call-script/", tag: "Plumbing" },
-                { title: "Drain Cleaning Upsell Script", description: "Turn drain cleanings into full-value visits.", href: "/resources/drain-cleaning-upsell-script/", tag: "Plumbing" },
+                { title: "Plumbing Dispatcher Script Template", description: "All plumbing scripts, benchmarks, and intake checklists.", href: "/resources/plumbing-dispatcher-script-template", tag: "Pillar" },
+                { title: "Burst Pipe Call Script", description: "Emergency script for burst pipes with shutoff guidance.", href: "/resources/burst-pipe-call-script", tag: "Plumbing" },
+                { title: "Drain Cleaning Upsell Script", description: "Turn drain cleanings into full-value visits.", href: "/resources/drain-cleaning-upsell-script", tag: "Plumbing" },
             ]}
         />
     </ResourceLayout>

@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ContractorHero } from "@/components/ContractorHero";
 import { Reveal } from "@/components/Reveal";
 import { TestimonialMetricsStrip } from "@/components/TestimonialMetricsStrip";
@@ -20,9 +20,19 @@ import { PricingTeaserCard } from "@/components/PricingTeaserCard";
 const ContractorFooter = lazy(() => import("@/components/ContractorFooter").then(m => ({ default: m.ContractorFooter })));
 const MobileFooterCTA = lazy(() => import("@/components/MobileFooterCTA").then(m => ({ default: m.MobileFooterCTA })));
 
+const LAZY_SECTION_HASHES = ["#live-demo", "#roi-calculator"];
+
 const Index = () => {
   const belowTheFoldRef = useRef<HTMLDivElement | null>(null);
-  const [isBelowTheFoldVisible, setIsBelowTheFoldVisible] = useState(false);
+  const { hash } = useLocation();
+  // Links like /#live-demo and /#roi-calculator point at lazy sections, so load
+  // them straight away when the URL asks for one; otherwise wait for the scroll.
+  const [isBelowTheFoldVisible, setIsBelowTheFoldVisible] = useState(() => LAZY_SECTION_HASHES.includes(hash));
+  useEffect(() => {
+    if (LAZY_SECTION_HASHES.includes(hash)) {
+      setIsBelowTheFoldVisible(true);
+    }
+  }, [hash]);
 
   // Track landing page view for funnel analytics (Sentry + PostHog)
   useEffect(() => {

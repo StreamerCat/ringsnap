@@ -52,11 +52,11 @@ const AverageTicketPlanner = () => {
         <ResourceLayout
             title="Average Revenue Per Job Growth Planner for Contractors | RingSnap"
             metaDescription="Plan your average ticket increase with trade-specific upsell menus, scripts, and revenue projections. Free tool for HVAC, plumbing, and electrical contractors."
-            canonical="/resources/increase-average-ticket/"
+            canonical="/resources/increase-average-ticket"
             keywords="increase average ticket contractor, average revenue per job, contractor upsell strategy, hvac upsell, plumber average ticket, increase job value"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Resources", href: "/resources/" },
+                { label: "Resources", href: "/resources" },
                 { label: "Average Ticket Growth Planner" },
             ]}
             toc={[
@@ -190,9 +190,9 @@ If you'd like, I can take care of it right now — since I'm already set up, the
 
             <RelatedResources
                 resources={[
-                    { title: "Drain Cleaning Upsell Script", description: "Turn basic drain cleanings into full-value visits.", href: "/resources/drain-cleaning-upsell-script/", tag: "Plumbing" },
-                    { title: "Service Pricing Calculator", description: "Build profitable pricing for all your services.", href: "/resources/service-pricing-calculator/", tag: "Calculator" },
-                    { title: "Missed Call Revenue Calculator", description: "See revenue lost from unanswered calls.", href: "/resources/missed-call-revenue-calculator/", tag: "Calculator" },
+                    { title: "Drain Cleaning Upsell Script", description: "Turn basic drain cleanings into full-value visits.", href: "/resources/drain-cleaning-upsell-script", tag: "Plumbing" },
+                    { title: "Service Pricing Calculator", description: "Build profitable pricing for all your services.", href: "/resources/service-pricing-calculator", tag: "Calculator" },
+                    { title: "Missed Call Revenue Calculator", description: "See revenue lost from unanswered calls.", href: "/resources/missed-call-revenue-calculator", tag: "Calculator" },
                 ]}
             />
         </ResourceLayout>

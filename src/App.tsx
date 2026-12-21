@@ -92,7 +92,9 @@ const CompareLanding = lazy(() => import("./pages/compare/CompareLanding"));
 const queryClient = new QueryClient();
 
 const HashScrollHandler = () => {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
+  // Re-run when the same #anchor is clicked again, but not on plain query changes.
+  const anchorKey = hash ? key : "";
 
   useEffect(() => {
     if (!hash) {
@@ -101,18 +103,54 @@ const HashScrollHandler = () => {
     }
 
     const targetId = decodeURIComponent(hash.slice(1));
-    const scrollToTarget = () => {
-      const target = document.getElementById(targetId);
-      if (!target) return false;
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-      return true;
+    // Sections such as the homepage live demo and ROI calculator are lazy-loaded,
+    // so the target may not exist yet, and content above it can still be loading
+    // and pushing it down. Keep looking for up to 4s, and keep the target in view
+    // while the layout settles, unless the visitor starts scrolling themselves.
+    const startedAt = Date.now();
+    let lastTop: number | null = null;
+    let stableTicks = 0;
+    let corrections = 0;
+    let cancelled = false;
+
+    const stop = () => {
+      cancelled = true;
     };
+    const userEvents = ["wheel", "touchstart", "keydown", "pointerdown"] as const;
+    userEvents.forEach((eventName) => window.addEventListener(eventName, stop, { once: true, passive: true }));
 
-    if (scrollToTarget()) return;
+    const interval = window.setInterval(() => {
+      if (cancelled || Date.now() - startedAt > 4000) {
+        window.clearInterval(interval);
+        return;
+      }
+      const target = document.getElementById(targetId);
+      if (!target) return;
 
-    const timeout = window.setTimeout(scrollToTarget, 250);
-    return () => window.clearTimeout(timeout);
-  }, [pathname, hash]);
+      const top = target.getBoundingClientRect().top;
+      if (lastTop === null) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else if (Math.abs(top - lastTop) > 1) {
+        // Still moving: the smooth scroll is running or content above is loading.
+        stableTicks = 0;
+      } else {
+        const expectedTop = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+        if (Math.abs(top - expectedTop) > 4 && corrections < 5) {
+          target.scrollIntoView({ behavior: "auto", block: "start" });
+          corrections += 1;
+          stableTicks = 0;
+        } else if (++stableTicks >= 3) {
+          window.clearInterval(interval);
+        }
+      }
+      lastTop = top;
+    }, 150);
+
+    return () => {
+      window.clearInterval(interval);
+      userEvents.forEach((eventName) => window.removeEventListener(eventName, stop));
+    };
+  }, [pathname, hash, anchorKey]);
 
   return null;
 };

@@ -73,11 +73,11 @@ const ElectricianCallScript = () => {
         <ResourceLayout
             title="Electrician Call Answering Script + Safety Triage Checklist (2026) | RingSnap"
             metaDescription="Free electrician call answering scripts for safety triage, panel upgrades, power outages, and after-hours calls. Includes safety triage checklist and booking benchmarks."
-            canonical="/resources/electrician-call-answering-script/"
+            canonical="/resources/electrician-call-answering-script"
             keywords="electrician call answering script, electrician dispatcher script template, electrical emergency call script, electrical call intake checklist, panel upgrade booking script, power outage call script, electrician answering service, electrical safety triage questions"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Resources", href: "/resources/" },
+                { label: "Resources", href: "/resources" },
                 { label: "Electrician Call Answering Script" },
             ]}
             toc={toc}
@@ -218,7 +218,7 @@ Based on what you're describing, it sounds like a panel evaluation would be the 
 The evaluation is [$XX], and if we do the upgrade, that fee applies toward the work. I have availability [date/time]. Want me to get you on the schedule?"`}
                 />
                 <p className="text-muted-foreground leading-relaxed mt-4">
-                    For more detail, see our <Link to="/resources/panel-upgrade-booking-script/" className="text-primary hover:underline">Panel Upgrade Booking Script</Link> guide.
+                    For more detail, see our <Link to="/resources/panel-upgrade-booking-script" className="text-primary hover:underline">Panel Upgrade Booking Script</Link> guide.
                 </p>
             </section>
 
@@ -254,7 +254,7 @@ First, let me ask a couple of questions to determine if this is something we can
 It sounds like we should get an electrician out to diagnose this. I have availability [today/tomorrow]. The diagnostic fee is [$XX], applied toward the repair. Can I get your name and address?'"`}
                 />
                 <p className="text-muted-foreground leading-relaxed mt-4">
-                    For more detail, check our <Link to="/resources/power-outage-call-script/" className="text-primary hover:underline">Power Outage Call Script</Link>.
+                    For more detail, check our <Link to="/resources/power-outage-call-script" className="text-primary hover:underline">Power Outage Call Script</Link>.
                 </p>
             </section>
 
@@ -285,7 +285,7 @@ It sounds like we should get an electrician out to diagnose this. I have availab
                     ]}
                 />
                 <p className="text-muted-foreground leading-relaxed mt-4">
-                    For standalone safety triage details, see <Link to="/resources/electrical-safety-triage-questions/" className="text-primary hover:underline">Electrical Safety Triage Questions</Link>.
+                    For standalone safety triage details, see <Link to="/resources/electrical-safety-triage-questions" className="text-primary hover:underline">Electrical Safety Triage Questions</Link>.
                 </p>
             </section>
 
@@ -315,7 +315,7 @@ It sounds like we should get an electrician out to diagnose this. I have availab
                 </div>
                 <p className="text-muted-foreground leading-relaxed">
                     Run your exact numbers with our{" "}
-                    <Link to="/resources/missed-call-revenue-calculator/" className="text-primary hover:underline">
+                    <Link to="/resources/missed-call-revenue-calculator" className="text-primary hover:underline">
                         Missed Call Revenue Calculator
                     </Link>.
                 </p>
@@ -347,19 +347,19 @@ It sounds like we should get an electrician out to diagnose this. I have availab
                     {
                         title: "Electrical Safety Triage Questions",
                         description: "The 8 safety questions every dispatcher should ask on electrical calls.",
-                        href: "/resources/electrical-safety-triage-questions/",
+                        href: "/resources/electrical-safety-triage-questions",
                         tag: "Electrical",
                     },
                     {
                         title: "Panel Upgrade Booking Script",
                         description: "Book panel upgrade consultations from capacity and EV charger inquiries.",
-                        href: "/resources/panel-upgrade-booking-script/",
+                        href: "/resources/panel-upgrade-booking-script",
                         tag: "Electrical",
                     },
                     {
                         title: "Power Outage Call Script",
                         description: "Differentiate utility outages from panel issues and dispatch only when needed.",
-                        href: "/resources/power-outage-call-script/",
+                        href: "/resources/power-outage-call-script",
                         tag: "Electrical",
                     },
                 ]}

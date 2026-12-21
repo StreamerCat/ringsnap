@@ -16,12 +16,12 @@ const PowerOutageCallScript = () => (
     <ResourceLayout
         title="Power Outage Call Script for Electricians (Free Template) | RingSnap"
         metaDescription="Free power outage call script for electrical dispatchers. Differentiate utility outages from panel issues, guide callers through basic checks, and dispatch only when needed."
-        canonical="/resources/power-outage-call-script/"
+        canonical="/resources/power-outage-call-script"
         keywords="power outage call script, electrician outage phone script, power outage triage, electrical service outage dispatch"
         breadcrumbs={[
             { label: "Home", href: "/" },
-            { label: "Resources", href: "/resources/" },
-            { label: "Electrician Scripts", href: "/resources/electrician-call-answering-script/" },
+            { label: "Resources", href: "/resources" },
+            { label: "Electrician Scripts", href: "/resources/electrician-call-answering-script" },
             { label: "Power Outage Call Script" },
         ]}
         toc={[
@@ -162,9 +162,9 @@ I have availability [today/tomorrow]. Can I get your information?'"`}
 
         <RelatedResources
             resources={[
-                { title: "Electrician Call Answering Script", description: "Complete call scripts with safety triage.", href: "/resources/electrician-call-answering-script/", tag: "Pillar" },
-                { title: "Electrical Safety Triage Questions", description: "The 8 questions every dispatcher must ask.", href: "/resources/electrical-safety-triage-questions/", tag: "Electrical" },
-                { title: "Panel Upgrade Booking Script", description: "Book panel upgrades from capacity and tripping concerns.", href: "/resources/panel-upgrade-booking-script/", tag: "Electrical" },
+                { title: "Electrician Call Answering Script", description: "Complete call scripts with safety triage.", href: "/resources/electrician-call-answering-script", tag: "Pillar" },
+                { title: "Electrical Safety Triage Questions", description: "The 8 questions every dispatcher must ask.", href: "/resources/electrical-safety-triage-questions", tag: "Electrical" },
+                { title: "Panel Upgrade Booking Script", description: "Book panel upgrades from capacity and tripping concerns.", href: "/resources/panel-upgrade-booking-script", tag: "Electrical" },
             ]}
         />
     </ResourceLayout>

@@ -16,12 +16,12 @@ const PanelUpgradeBookingScript = () => (
     <ResourceLayout
         title="Panel Upgrade Booking Script for Electricians (Free Template) | RingSnap"
         metaDescription="Free panel upgrade booking script for electrical dispatchers. Book $2,000–$5,000+ panel upgrade consultations from capacity concerns and EV charger inquiries."
-        canonical="/resources/panel-upgrade-booking-script/"
+        canonical="/resources/panel-upgrade-booking-script"
         keywords="panel upgrade booking script, electrical panel upgrade phone script, book panel upgrade, ev charger panel script"
         breadcrumbs={[
             { label: "Home", href: "/" },
-            { label: "Resources", href: "/resources/" },
-            { label: "Electrician Scripts", href: "/resources/electrician-call-answering-script/" },
+            { label: "Resources", href: "/resources" },
+            { label: "Electrician Scripts", href: "/resources/electrician-call-answering-script" },
             { label: "Panel Upgrade Booking Script" },
         ]}
         toc={[
@@ -133,9 +133,9 @@ The evaluation is [$XX], and that fee applies toward the upgrade if you decide t
 
         <RelatedResources
             resources={[
-                { title: "Electrician Call Answering Script", description: "Complete electrician call scripts and safety triage.", href: "/resources/electrician-call-answering-script/", tag: "Pillar" },
-                { title: "Electrical Safety Triage Questions", description: "The 8 safety questions for every electrical call.", href: "/resources/electrical-safety-triage-questions/", tag: "Electrical" },
-                { title: "Increase Average Ticket Planner", description: "Plan your average ticket growth with upsell strategies.", href: "/resources/increase-average-ticket/", tag: "Calculator" },
+                { title: "Electrician Call Answering Script", description: "Complete electrician call scripts and safety triage.", href: "/resources/electrician-call-answering-script", tag: "Pillar" },
+                { title: "Electrical Safety Triage Questions", description: "The 8 safety questions for every electrical call.", href: "/resources/electrical-safety-triage-questions", tag: "Electrical" },
+                { title: "Increase Average Ticket Planner", description: "Plan your average ticket growth with upsell strategies.", href: "/resources/increase-average-ticket", tag: "Calculator" },
             ]}
         />
     </ResourceLayout>

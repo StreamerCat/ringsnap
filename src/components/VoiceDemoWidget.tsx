@@ -1,6 +1,10 @@
 import Vapi from "@vapi-ai/web";
 import { useEffect, useRef, useState } from "react";
 
+// Visitors often take several seconds to answer the browser's microphone
+// prompt, and joining the call itself can take a few more, so 10s was too short.
+const CONNECT_TIMEOUT_MS = 30000;
+
 // State machine for demo widget
 type DemoState = 'initializing' | 'ready' | 'connecting' | 'active' | 'error';
 
@@ -119,6 +123,11 @@ export const VoiceDemoWidget = () => {
         };
 
         vapiRef.current.on("call-start", handleCallStart);
+        vapiRef.current.on("call-start-failed", (event) => {
+          console.error('[Voice Demo] Call failed to start:', event);
+          setDemoState('error');
+          setErrorMessage('Connection failed. Please try again.');
+        });
         vapiRef.current.on("call-end", handleCallEnd);
 
         console.log('[Voice Demo] Initialization complete');
@@ -153,7 +162,7 @@ export const VoiceDemoWidget = () => {
           setErrorMessage('Connection timeout. Please try again.');
           vapiRef.current?.stop();
         }
-      }, 10000);
+      }, CONNECT_TIMEOUT_MS);
 
       return () => clearTimeout(timeout);
     }
@@ -192,8 +201,11 @@ export const VoiceDemoWidget = () => {
   };
 
   // Determine button state
-  const isButtonDisabled = demoState === 'initializing' || demoState === 'connecting' || demoState === 'error';
-  const buttonText = demoState === 'connecting' ? 'Connecting...' : 'Hear It in Action';
+  // An error after the config loaded (mic denied, timeout, dropped call) can be
+  // retried, so keep the button usable instead of locking the demo until reload.
+  const canRetry = demoState === 'error' && !!vapiConfig && !!vapiRef.current;
+  const isButtonDisabled = demoState === 'initializing' || demoState === 'connecting' || (demoState === 'error' && !canRetry);
+  const buttonText = demoState === 'connecting' ? 'Connecting...' : canRetry ? 'Try Again' : 'Hear It in Action';
 
   return (
     <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center">
@@ -252,7 +264,11 @@ export const VoiceDemoWidget = () => {
                 </svg>
                 <div className="flex-1 text-left">
                   <p className="font-medium">{errorMessage}</p>
-                  <p className="text-xs text-amber-800 mt-1">Please try refreshing the page or contact support if the issue persists.</p>
+                  <p className="text-xs text-amber-800 mt-1">
+                    {canRetry
+                      ? 'Check that your browser can use the microphone, then press Try Again.'
+                      : 'Please try refreshing the page or contact support if the issue persists.'}
+                  </p>
                 </div>
               </div>
             </div>

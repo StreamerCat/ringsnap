@@ -73,11 +73,11 @@ const PlumbingDispatcherScript = () => {
         <ResourceLayout
             title="Plumbing Dispatcher Script Template + Emergency Call Intake (2026) | RingSnap"
             metaDescription="Free plumbing dispatcher scripts for burst pipes, sewer backups, drain cleaning, and after-hours calls. Includes emergency intake checklist and booking benchmarks."
-            canonical="/resources/plumbing-dispatcher-script-template/"
+            canonical="/resources/plumbing-dispatcher-script-template"
             keywords="plumbing dispatcher script template, plumbing call center script, plumbing emergency call script, plumbing call intake checklist, after hours plumbing answering script, burst pipe phone script, sewer backup phone script, drain cleaning booking script, plumber missed calls"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Resources", href: "/resources/" },
+                { label: "Resources", href: "/resources" },
                 { label: "Plumbing Dispatcher Script Template" },
             ]}
             toc={toc}
@@ -226,7 +226,7 @@ I have availability [today/tomorrow]. Our drain clearing starts at [$XX], and if
 Can I get your name and address to get you on the schedule?"`}
                 />
                 <p className="text-muted-foreground leading-relaxed mt-4">
-                    For detailed upsell strategies, see our <Link to="/resources/drain-cleaning-upsell-script/" className="text-primary hover:underline">Drain Cleaning Upsell Script</Link>.
+                    For detailed upsell strategies, see our <Link to="/resources/drain-cleaning-upsell-script" className="text-primary hover:underline">Drain Cleaning Upsell Script</Link>.
                 </p>
             </section>
 
@@ -310,7 +310,7 @@ Is there anything else I can help with while you wait? Hang in there — we'll g
                 </div>
                 <p className="text-muted-foreground leading-relaxed">
                     And that's just emergency calls. Factor in routine service calls and you're likely leaving $150K+ on the table annually. Use our{" "}
-                    <Link to="/resources/missed-call-revenue-calculator/" className="text-primary hover:underline">
+                    <Link to="/resources/missed-call-revenue-calculator" className="text-primary hover:underline">
                         Missed Call Revenue Calculator
                     </Link>{" "}
                     to see your exact numbers.
@@ -344,19 +344,19 @@ Is there anything else I can help with while you wait? Hang in there — we'll g
                     {
                         title: "Burst Pipe Call Script",
                         description: "Step-by-step script for handling burst pipe emergencies on the phone.",
-                        href: "/resources/burst-pipe-call-script/",
+                        href: "/resources/burst-pipe-call-script",
                         tag: "Plumbing",
                     },
                     {
                         title: "Sewer Backup Call Script",
                         description: "Safety-first script for sewer backup calls with health hazard guidance.",
-                        href: "/resources/sewer-backup-call-script/",
+                        href: "/resources/sewer-backup-call-script",
                         tag: "Plumbing",
                     },
                     {
                         title: "Drain Cleaning Upsell Script",
                         description: "Turn a drain clearing into a full-value visit with camera inspections.",
-                        href: "/resources/drain-cleaning-upsell-script/",
+                        href: "/resources/drain-cleaning-upsell-script",
                         tag: "Plumbing",
                     },
                 ]}
