@@ -1,4 +1,4 @@
-import Vapi from "@vapi-ai/web";
+import type Vapi from "@vapi-ai/web";
 import { useEffect, useRef, useState } from "react";
 
 // Visitors often take several seconds to answer the browser's microphone
@@ -97,39 +97,9 @@ export const VoiceDemoWidget = () => {
           publicKey: data.publicKey
         });
 
-        // Initialize voice demo client with fetched credentials
-        vapiRef.current = new Vapi(data.publicKey);
-        console.log('[Voice Demo] Client initialized');
-
-        // Add error event handler
-        vapiRef.current.on("error", (error) => {
-          console.error('[Voice Demo] Error:', error);
-          setDemoState('error');
-          const errorMsg = sanitizeErrorMessage(error?.message || 'Connection failed');
-          if (errorMsg.toLowerCase().includes('microphone') || errorMsg.toLowerCase().includes('permission')) {
-            setErrorMessage('Microphone access required.');
-          } else {
-            setErrorMessage('Connection failed. Please try again.');
-          }
-        });
-
-        const handleCallStart = () => {
-          console.log('[Voice Demo] Call started');
-          setDemoState('active');
-        };
-        const handleCallEnd = () => {
-          console.log('[Voice Demo] Call ended');
-          setDemoState('ready');
-        };
-
-        vapiRef.current.on("call-start", handleCallStart);
-        vapiRef.current.on("call-start-failed", (event) => {
-          console.error('[Voice Demo] Call failed to start:', event);
-          setDemoState('error');
-          setErrorMessage('Connection failed. Please try again.');
-        });
-        vapiRef.current.on("call-end", handleCallEnd);
-
+        // The voice SDK (~300 KB with its calling library) is loaded on the
+        // first press of the button, not on page load, to keep it off the
+        // critical path of every page that shows this demo.
         console.log('[Voice Demo] Initialization complete');
         setDemoState('ready');
       } catch (error) {
@@ -152,6 +122,45 @@ export const VoiceDemoWidget = () => {
     };
   }, []);
 
+  const getClient = async (publicKey: string): Promise<Vapi> => {
+    if (vapiRef.current) return vapiRef.current;
+    const { default: VapiClient } = await import("@vapi-ai/web");
+    const client = new VapiClient(publicKey);
+    console.log('[Voice Demo] Client initialized');
+
+    // Add error event handler
+    client.on("error", (error) => {
+      console.error('[Voice Demo] Error:', error);
+      setDemoState('error');
+      const errorMsg = sanitizeErrorMessage(error?.message || 'Connection failed');
+      if (errorMsg.toLowerCase().includes('microphone') || errorMsg.toLowerCase().includes('permission')) {
+        setErrorMessage('Microphone access required.');
+      } else {
+        setErrorMessage('Connection failed. Please try again.');
+      }
+    });
+
+    const handleCallStart = () => {
+      console.log('[Voice Demo] Call started');
+      setDemoState('active');
+    };
+    const handleCallEnd = () => {
+      console.log('[Voice Demo] Call ended');
+      setDemoState('ready');
+    };
+
+    client.on("call-start", handleCallStart);
+    client.on("call-start-failed", (event) => {
+      console.error('[Voice Demo] Call failed to start:', event);
+      setDemoState('error');
+      setErrorMessage('Connection failed. Please try again.');
+    });
+    client.on("call-end", handleCallEnd);
+
+    vapiRef.current = client;
+    return client;
+  };
+
   // Timeout protection for connecting state
   useEffect(() => {
     if (demoState === 'connecting') {
@@ -169,7 +178,7 @@ export const VoiceDemoWidget = () => {
   }, [demoState]);
 
   const startCall = async () => {
-    if (!vapiConfig || !vapiRef.current) {
+    if (!vapiConfig) {
       setErrorMessage('Demo not ready. Please refresh the page.');
       setDemoState('error');
       return;
@@ -179,7 +188,8 @@ export const VoiceDemoWidget = () => {
     setDemoState('connecting');
     setErrorMessage(null);
     try {
-      await vapiRef.current.start(vapiConfig.assistantId);
+      const client = await getClient(vapiConfig.publicKey);
+      await client.start(vapiConfig.assistantId);
       console.log('[Voice Demo] Call start request sent');
     } catch (error) {
       console.error('[Voice Demo] Failed to start call:', error);
@@ -203,7 +213,7 @@ export const VoiceDemoWidget = () => {
   // Determine button state
   // An error after the config loaded (mic denied, timeout, dropped call) can be
   // retried, so keep the button usable instead of locking the demo until reload.
-  const canRetry = demoState === 'error' && !!vapiConfig && !!vapiRef.current;
+  const canRetry = demoState === 'error' && !!vapiConfig;
   const isButtonDisabled = demoState === 'initializing' || demoState === 'connecting' || (demoState === 'error' && !canRetry);
   const buttonText = demoState === 'connecting' ? 'Connecting...' : canRetry ? 'Try Again' : 'Hear It in Action';
 
