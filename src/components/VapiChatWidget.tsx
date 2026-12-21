@@ -264,7 +264,7 @@ export function VapiChatWidget() {
 
                     // @ts-expect-error - web-component props
                     requireConsent="true"
-                    termsContent="By chatting, you agree to our [Privacy Policy](/privacy) and [Terms of Service](/terms)."
+                    termsContent="By chatting, you agree to the RingSnap Privacy Policy and Terms of Service, linked at the bottom of every page."
                     localStorageKey="ringsnap_vapi_consent"
                 />
             </Sentry.ErrorBoundary>

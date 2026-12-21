@@ -12,7 +12,7 @@ export const SolutionDemo = () => {
     });
   };
   return (
-    <section id="live-demo" className="section-spacer bg-background">
+    <section id="live-demo" className="section-spacer bg-background scroll-mt-16">
       <div className="container mx-auto px-4 max-w-7xl">
         <hr className="section-divider mb-8 sm:mb-12" />
         <div className="max-w-4xl mx-auto text-center mb-8 sm:mb-12">

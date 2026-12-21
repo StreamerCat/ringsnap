@@ -34,11 +34,11 @@ const AfterHoursCalculator = () => {
         <ResourceLayout
             title="After-Hours Call Opportunity Calculator for Contractors | RingSnap"
             metaDescription="Calculate the revenue hiding in your after-hours call volume. Free calculator for HVAC, plumbing, and electrical contractors. See your monthly opportunity."
-            canonical="/resources/after-hours-call-calculator/"
+            canonical="/resources/after-hours-call-calculator"
             keywords="after hours call calculator, contractor after hours revenue, after hours answering calculator, plumber after hours calls"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Resources", href: "/resources/" },
+                { label: "Resources", href: "/resources" },
                 { label: "After-Hours Call Calculator" },
             ]}
             toc={[
@@ -153,9 +153,9 @@ const AfterHoursCalculator = () => {
 
             <RelatedResources
                 resources={[
-                    { title: "Missed Call Revenue Calculator", description: "Calculate total lost revenue from all missed calls.", href: "/resources/missed-call-revenue-calculator/", tag: "Calculator" },
-                    { title: "HVAC After-Hours Script", description: "After-hours answering script with triage guide.", href: "/resources/hvac-after-hours-answering-script/", tag: "HVAC" },
-                    { title: "Service Pricing Calculator", description: "Build profitable pricing including after-hours rates.", href: "/resources/service-pricing-calculator/", tag: "Calculator" },
+                    { title: "Missed Call Revenue Calculator", description: "Calculate total lost revenue from all missed calls.", href: "/resources/missed-call-revenue-calculator", tag: "Calculator" },
+                    { title: "HVAC After-Hours Script", description: "After-hours answering script with triage guide.", href: "/resources/hvac-after-hours-answering-script", tag: "HVAC" },
+                    { title: "Service Pricing Calculator", description: "Build profitable pricing including after-hours rates.", href: "/resources/service-pricing-calculator", tag: "Calculator" },
                 ]}
             />
         </ResourceLayout>

@@ -56,10 +56,10 @@ export const ContractorHero = () => {
     }
   }, []);
 
+  // Going through the URL hash lets the homepage load the lazy demo section
+  // first, then scroll once it is in place (see HashScrollHandler in App.tsx).
   const scrollToVapiDemo = () => {
-    document.getElementById('live-demo')?.scrollIntoView({
-      behavior: 'smooth'
-    });
+    navigate({ hash: 'live-demo' });
   };
 
   const handleHeroCtaClick = () => {

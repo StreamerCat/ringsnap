@@ -221,7 +221,7 @@ export const ContractorPricing = ({ showHeading = true, className }: ContractorP
         </p>
       </div>
 
-      <section className="section-spacer px-4 sm:px-6">
+      <section id="pricing" className="section-spacer px-4 sm:px-6 scroll-mt-20">
         <div className="container mx-auto max-w-7xl">
           <p className="text-center text-sm sm:text-base text-muted-foreground mb-5 sm:mb-6">Credit card required to start. Won't be charged during your 3-day trial. Cancel anytime before trial ends.</p>
           <div className="grid gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-4">

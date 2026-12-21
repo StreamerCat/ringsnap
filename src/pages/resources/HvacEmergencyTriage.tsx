@@ -25,12 +25,12 @@ const HvacEmergencyTriage = () => (
     <ResourceLayout
         title="HVAC Emergency Call Triage Guide (2026) | RingSnap"
         metaDescription="HVAC emergency triage guide for dispatchers: gas leak protocol, no-heat scripts, AC failure handling, and the triage checklist that separates real emergencies from morning appointments."
-        canonical="/resources/hvac-emergency-call-triage/"
+        canonical="/resources/hvac-emergency-call-triage"
         keywords="hvac emergency call triage, hvac emergency dispatch, hvac gas leak protocol, no heat emergency script, ac failure triage"
         breadcrumbs={[
             { label: "Home", href: "/" },
-            { label: "Resources", href: "/resources/" },
-            { label: "HVAC Dispatcher Scripts", href: "/resources/hvac-dispatcher-script-template/" },
+            { label: "Resources", href: "/resources" },
+            { label: "HVAC Dispatcher Scripts", href: "/resources/hvac-dispatcher-script-template" },
             { label: "Emergency Call Triage" },
         ]}
         toc={toc}
@@ -174,9 +174,9 @@ I have availability [today/tomorrow]. Our diagnostic fee is [$XX], applied towar
 
         <RelatedResources
             resources={[
-                { title: "HVAC Dispatcher Script Template", description: "Complete HVAC dispatcher scripts and call flow.", href: "/resources/hvac-dispatcher-script-template/", tag: "Pillar" },
-                { title: "HVAC After-Hours Script", description: "After-hours answering with emergency triage.", href: "/resources/hvac-after-hours-answering-script/", tag: "HVAC" },
-                { title: "After-Hours Call Calculator", description: "See how much revenue hides in your after-hours call volume.", href: "/resources/after-hours-call-calculator/", tag: "Calculator" },
+                { title: "HVAC Dispatcher Script Template", description: "Complete HVAC dispatcher scripts and call flow.", href: "/resources/hvac-dispatcher-script-template", tag: "Pillar" },
+                { title: "HVAC After-Hours Script", description: "After-hours answering with emergency triage.", href: "/resources/hvac-after-hours-answering-script", tag: "HVAC" },
+                { title: "After-Hours Call Calculator", description: "See how much revenue hides in your after-hours call volume.", href: "/resources/after-hours-call-calculator", tag: "Calculator" },
             ]}
         />
     </ResourceLayout>

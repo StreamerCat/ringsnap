@@ -24,12 +24,12 @@ const HvacPriceShopperScript = () => (
     <ResourceLayout
         title="HVAC Price Shopper Phone Script (Free Template) | RingSnap"
         metaDescription="Free phone script for handling HVAC price shoppers. Convert more price calls into booked jobs using a value-first approach. Copy, paste, and use today."
-        canonical="/resources/hvac-price-shopper-phone-script/"
+        canonical="/resources/hvac-price-shopper-phone-script"
         keywords="hvac price shopper script, hvac price shopping phone, handle hvac price shoppers, hvac tune up price script"
         breadcrumbs={[
             { label: "Home", href: "/" },
-            { label: "Resources", href: "/resources/" },
-            { label: "HVAC Dispatcher Scripts", href: "/resources/hvac-dispatcher-script-template/" },
+            { label: "Resources", href: "/resources" },
+            { label: "HVAC Dispatcher Scripts", href: "/resources/hvac-dispatcher-script-template" },
             { label: "Price Shopper Script" },
         ]}
         toc={toc}
@@ -135,9 +135,9 @@ I have a spot open [today/tomorrow]. Can I get your name and address?"
 
         <RelatedResources
             resources={[
-                { title: "HVAC Dispatcher Script Template", description: "Complete dispatcher scripts, benchmarks, and intake checklists.", href: "/resources/hvac-dispatcher-script-template/", tag: "Pillar" },
-                { title: "HVAC After-Hours Answering Script", description: "After-hours script with emergency triage and overnight booking.", href: "/resources/hvac-after-hours-answering-script/", tag: "HVAC" },
-                { title: "Service Pricing Calculator", description: "Build profitable pricing using your real labor and margin numbers.", href: "/resources/service-pricing-calculator/", tag: "Calculator" },
+                { title: "HVAC Dispatcher Script Template", description: "Complete dispatcher scripts, benchmarks, and intake checklists.", href: "/resources/hvac-dispatcher-script-template", tag: "Pillar" },
+                { title: "HVAC After-Hours Answering Script", description: "After-hours script with emergency triage and overnight booking.", href: "/resources/hvac-after-hours-answering-script", tag: "HVAC" },
+                { title: "Service Pricing Calculator", description: "Build profitable pricing using your real labor and margin numbers.", href: "/resources/service-pricing-calculator", tag: "Calculator" },
             ]}
         />
     </ResourceLayout>

@@ -47,11 +47,11 @@ const MissedCallCalculator = () => {
         <ResourceLayout
             title="Missed Call Revenue Calculator for Contractors | RingSnap"
             metaDescription="Calculate how much revenue your contractor shop loses from missed calls. Free calculator for HVAC, plumbing, and electrical businesses. See your monthly and annual losses."
-            canonical="/resources/missed-call-revenue-calculator/"
+            canonical="/resources/missed-call-revenue-calculator"
             keywords="missed call revenue calculator, contractor missed call cost, plumber missed calls, hvac missed calls, electrician missed calls"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Resources", href: "/resources/" },
+                { label: "Resources", href: "/resources" },
                 { label: "Missed Call Revenue Calculator" },
             ]}
             toc={toc}
@@ -230,7 +230,7 @@ const MissedCallCalculator = () => {
                 )}
                 <p className="text-muted-foreground leading-relaxed mt-4">
                     Want to see what your after-hours calls specifically are worth? Try the{" "}
-                    <Link to="/resources/after-hours-call-calculator/" className="text-primary hover:underline">After-Hours Call Calculator</Link>.
+                    <Link to="/resources/after-hours-call-calculator" className="text-primary hover:underline">After-Hours Call Calculator</Link>.
                 </p>
             </section>
 
@@ -242,9 +242,9 @@ const MissedCallCalculator = () => {
 
             <RelatedResources
                 resources={[
-                    { title: "After-Hours Call Calculator", description: "Calculate revenue hiding in your after-hours volume.", href: "/resources/after-hours-call-calculator/", tag: "Calculator" },
-                    { title: "HVAC Dispatcher Script Template", description: "Improve booking rate with proven call scripts.", href: "/resources/hvac-dispatcher-script-template/", tag: "HVAC" },
-                    { title: "Plumbing Dispatcher Script Template", description: "Emergency scripts that capture more plumbing jobs.", href: "/resources/plumbing-dispatcher-script-template/", tag: "Plumbing" },
+                    { title: "After-Hours Call Calculator", description: "Calculate revenue hiding in your after-hours volume.", href: "/resources/after-hours-call-calculator", tag: "Calculator" },
+                    { title: "HVAC Dispatcher Script Template", description: "Improve booking rate with proven call scripts.", href: "/resources/hvac-dispatcher-script-template", tag: "HVAC" },
+                    { title: "Plumbing Dispatcher Script Template", description: "Emergency scripts that capture more plumbing jobs.", href: "/resources/plumbing-dispatcher-script-template", tag: "Plumbing" },
                 ]}
             />
         </ResourceLayout>

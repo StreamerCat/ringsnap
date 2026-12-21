@@ -24,12 +24,12 @@ const HvacAfterHoursScript = () => (
     <ResourceLayout
         title="HVAC After-Hours Answering Script (Free Template) | RingSnap"
         metaDescription="Free after-hours HVAC answering script with emergency triage, overnight booking, and reassurance language. Copy, paste, and stop losing after-hours revenue."
-        canonical="/resources/hvac-after-hours-answering-script/"
+        canonical="/resources/hvac-after-hours-answering-script"
         keywords="after hours hvac answering script, hvac after hours phone script, hvac overnight answering, hvac emergency after hours"
         breadcrumbs={[
             { label: "Home", href: "/" },
-            { label: "Resources", href: "/resources/" },
-            { label: "HVAC Dispatcher Scripts", href: "/resources/hvac-dispatcher-script-template/" },
+            { label: "Resources", href: "/resources" },
+            { label: "HVAC Dispatcher Scripts", href: "/resources/hvac-dispatcher-script-template" },
             { label: "After-Hours Answering Script" },
         ]}
         toc={toc}
@@ -157,9 +157,9 @@ Thank you for calling [Company Name] — we'll talk to you tomorrow!'"`}
 
         <RelatedResources
             resources={[
-                { title: "HVAC Dispatcher Script Template", description: "Complete HVAC call scripts, benchmarks, and intake checklists.", href: "/resources/hvac-dispatcher-script-template/", tag: "Pillar" },
-                { title: "HVAC Emergency Call Triage", description: "Triage guide for gas leaks, no-heat, and AC failures.", href: "/resources/hvac-emergency-call-triage/", tag: "HVAC" },
-                { title: "Missed Call Revenue Calculator", description: "Calculate your monthly and annual lost revenue from missed calls.", href: "/resources/missed-call-revenue-calculator/", tag: "Calculator" },
+                { title: "HVAC Dispatcher Script Template", description: "Complete HVAC call scripts, benchmarks, and intake checklists.", href: "/resources/hvac-dispatcher-script-template", tag: "Pillar" },
+                { title: "HVAC Emergency Call Triage", description: "Triage guide for gas leaks, no-heat, and AC failures.", href: "/resources/hvac-emergency-call-triage", tag: "HVAC" },
+                { title: "Missed Call Revenue Calculator", description: "Calculate your monthly and annual lost revenue from missed calls.", href: "/resources/missed-call-revenue-calculator", tag: "Calculator" },
             ]}
         />
     </ResourceLayout>
