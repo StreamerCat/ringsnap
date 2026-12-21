@@ -110,3 +110,9 @@
 # Note: Redirects are handled in public/_redirects file
 # This keeps routing configuration in one place and is easier to maintain
 # Build trigger: Wed Jan 28 20:40:21 MST 2026
+
+# Production must ship prerendered HTML. Without it, crawlers and AI search
+# bots get an empty app shell with no headings or text. Failing the build is
+# safer than publishing blank pages, so the previous deploy stays live.
+[context.production.environment]
+  REQUIRE_PRERENDER = "true"
