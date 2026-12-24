@@ -28,10 +28,11 @@ const MobileFooterCTA = lazy(() =>
 
 const crmSchema = {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "Service",
+  serviceType: "AI receptionist and answering service",
+  provider: { "@type": "Organization", name: "RingSnap", url: "https://getringsnap.com" },
+  areaServed: "US",
   name: "RingSnap — AI Receptionist with Built-In CRM for Contractors",
-  applicationCategory: "BusinessApplication",
-  operatingSystem: "Web",
   url: "https://getringsnap.com/crm",
   description:
     "RingSnap captures every inbound call as a lead, logs full context, routes by intent, and helps home service teams follow through — all built into the same platform as your AI receptionist.",

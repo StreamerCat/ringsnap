@@ -71,7 +71,7 @@ const PlumbingDispatcherScript = () => {
 
     return (
         <ResourceLayout
-            title="Plumbing Dispatcher Script Template + Emergency Call Intake (2026) | RingSnap"
+            title="Plumbing Dispatcher Script Template (2026) | RingSnap"
             metaDescription="Free plumbing dispatcher scripts for burst pipes, sewer backups, drain cleaning, and after-hours calls. Includes emergency intake checklist and booking benchmarks."
             canonical="/resources/plumbing-dispatcher-script-template"
             keywords="plumbing dispatcher script template, plumbing call center script, plumbing emergency call script, plumbing call intake checklist, after hours plumbing answering script, burst pipe phone script, sewer backup phone script, drain cleaning booking script, plumber missed calls"

@@ -79,7 +79,7 @@ const AfterHoursAnsweringService = () => {
   return (
     <>
       <Helmet>
-        <title>After-Hours Answering Service for Contractors | 24/7 Coverage | RingSnap</title>
+        <title>After-Hours Answering Service for Contractors | RingSnap</title>
         <meta
           name="description"
           content="Stop losing after-hours jobs. RingSnap's AI answering service covers nights, weekends, and holidays for HVAC, plumbing, electrical, and roofing contractors. Triages emergencies, books jobs, costs less than one missed call. Try free."

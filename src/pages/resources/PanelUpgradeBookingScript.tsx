@@ -14,7 +14,7 @@ const faqs = [
 
 const PanelUpgradeBookingScript = () => (
     <ResourceLayout
-        title="Panel Upgrade Booking Script for Electricians (Free Template) | RingSnap"
+        title="Panel Upgrade Booking Script (Free Template) | RingSnap"
         metaDescription="Free panel upgrade booking script for electrical dispatchers. Book $2,000–$5,000+ panel upgrade consultations from capacity concerns and EV charger inquiries."
         canonical="/resources/panel-upgrade-booking-script"
         keywords="panel upgrade booking script, electrical panel upgrade phone script, book panel upgrade, ev charger panel script"

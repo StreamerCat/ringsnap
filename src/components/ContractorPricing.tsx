@@ -18,6 +18,8 @@ import { useState } from "react";
 
 interface ContractorPricingProps {
   showHeading?: boolean;
+  /** Use "h1" only on a page where this heading is the page's main heading. */
+  headingLevel?: "h1" | "h2";
   className?: string;
 }
 
@@ -187,7 +189,8 @@ function CompCell({ value }: { value: boolean | string }) {
   return <span className="inline-flex rounded-full bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600">{value}</span>;
 }
 
-export const ContractorPricing = ({ showHeading = true, className }: ContractorPricingProps) => {
+export const ContractorPricing = ({ showHeading = true, headingLevel = "h2", className }: ContractorPricingProps) => {
+  const Heading = headingLevel;
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -202,9 +205,9 @@ export const ContractorPricing = ({ showHeading = true, className }: ContractorP
       <section className="bg-gradient-to-br from-off-white to-cream/30 text-center px-4 sm:px-6 py-8 sm:py-10 lg:py-12">
         <div className="container mx-auto max-w-3xl">
           {showHeading && (
-            <h1 className="text-3xl leading-tight font-bold tracking-tight sm:text-4xl lg:text-[2.75rem] mb-3 sm:mb-4" style={{ color: "hsl(var(--charcoal))" }}>
+            <Heading className="text-3xl leading-tight font-bold tracking-tight sm:text-4xl lg:text-[2.75rem] mb-3 sm:mb-4" style={{ color: "hsl(var(--charcoal))" }}>
               Stop Losing <span style={{ color: "hsl(var(--primary))" }}>$4,200 a Month</span> to Missed Calls
-            </h1>
+            </Heading>
           )}
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-5 sm:mb-6">
             RingSnap answers every call, books every job, and logs it to your CRM — built exclusively for home service contractors.
