@@ -129,12 +129,13 @@ const MissedCalls = () => {
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "Service",
+    serviceType: "AI receptionist and answering service",
+    provider: { "@type": "Organization", name: "RingSnap", url: "https://getringsnap.com" },
+    areaServed: "US",
     name: "RingSnap – AI Answering Service for Home-Service Contractors",
     description:
       "RingSnap answers missed, after-hours, and overflow calls for home-service contractors. Captures job details, flags emergencies, and helps you book more work without hiring extra staff.",
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
     url: "https://getringsnap.com/home-services-answering-service",
   };
 

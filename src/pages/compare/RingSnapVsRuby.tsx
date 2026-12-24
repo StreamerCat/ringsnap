@@ -24,7 +24,7 @@ const schema = {
 
 const config: ComparisonConfig = {
   seo: {
-    title: "RingSnap vs Ruby Receptionists | AI Answering for Home Service Contractors",
+    title: "RingSnap vs Ruby Receptionists for Contractors",
     description:
       "RingSnap vs Ruby: Which is better for HVAC, plumbing, electrical, and roofing contractors? Compare AI answering vs human virtual receptionists — features, pricing, and fit.",
     canonical: "https://getringsnap.com/compare/ringsnap-vs-ruby",

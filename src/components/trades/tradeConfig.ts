@@ -275,7 +275,7 @@ export const tradeConfigs: Record<string, TradeConfig> = {
       emergencyRate: "64%"
     },
     seo: {
-      title: "AI Receptionist for Electricians | Electrical Answering Service | RingSnap",
+      title: "AI Receptionist for Electricians | RingSnap",
       description: "Stop losing $7,400/month to unanswered calls. RingSnap's AI receptionist triages electrical emergencies, books panel upgrades, and handles calls 24/7. Made for electricians. Try free.",
       keywords: "AI receptionist for electricians, electrician answering service, electrical answering service, virtual receptionist for electricians, electrical emergency calls, panel upgrade quotes, 24/7 electrical service",
       canonical: "https://getringsnap.com/electricians"

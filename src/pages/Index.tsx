@@ -67,11 +67,12 @@ const Index = () => {
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "Service",
+    "serviceType": "AI receptionist and answering service",
+    "provider": { "@type": "Organization", "name": "RingSnap", "url": "https://getringsnap.com" },
+    "areaServed": "US",
     "name": "RingSnap - Virtual Receptionist for Contractors",
     "description": "Human-sounding virtual receptionist that answers calls 24/7, books jobs automatically, and connects with customers warmly. Made for plumbers, HVAC, electrical, and roofing contractors.",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web",
     "offers": [
       {
         "@type": "Offer",

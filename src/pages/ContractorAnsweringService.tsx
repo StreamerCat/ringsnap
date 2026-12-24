@@ -91,7 +91,7 @@ const ContractorAnsweringService = () => {
   return (
     <>
       <Helmet>
-        <title>Contractor Answering Service | AI Phone Answering for Contractors | RingSnap</title>
+        <title>Contractor Answering Service | AI Phone Answering | RingSnap</title>
         <meta
           name="description"
           content="Stop missing contractor calls. RingSnap's AI answering service answers every call 24/7 for HVAC, plumbing, electrical, and roofing contractors — triages emergencies, books jobs, and costs less than a live service. Try free."

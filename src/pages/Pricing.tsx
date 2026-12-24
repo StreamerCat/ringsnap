@@ -17,10 +17,11 @@ const Pricing = () => {
 
     const softwareApplicationSchema = {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
+        "@type": "Service",
+        "serviceType": "AI receptionist and answering service",
+        "provider": { "@type": "Organization", "name": "RingSnap", "url": "https://getringsnap.com" },
+        "areaServed": "US",
         "name": "RingSnap",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
         "url": "https://getringsnap.com/pricing",
         "description": "AI receptionist built exclusively for home service contractors — answers calls 24/7, books jobs, logs to CRM. Priced per handled call. Starting at $59/month.",
         "offers": [
@@ -150,7 +151,7 @@ const Pricing = () => {
                                 <div className="animate-pulse text-muted-foreground">Loading pricing...</div>
                             </div>
                         }>
-                            <ContractorPricing showHeading={true} />
+                            <ContractorPricing showHeading={true} headingLevel="h1" />
 
                             {/* Compare alternatives */}
                             <section aria-labelledby="pricing-compare-heading" className="section-spacer-compact bg-muted/30 border-t border-border/10">

@@ -72,7 +72,7 @@ const HvacDispatcherScript = () => {
 
     return (
         <ResourceLayout
-            title="HVAC Dispatcher Script Template + Call Intake Checklist (2026) | RingSnap"
+            title="HVAC Dispatcher Script Template (2026) | RingSnap"
             metaDescription="Free copy/paste HVAC dispatcher scripts for booking calls, handling price shoppers, after-hours coverage, and emergency triage. Includes call intake checklist and benchmarks."
             canonical="/resources/hvac-dispatcher-script-template"
             keywords="hvac dispatcher script template, hvac call booking script, hvac call scripts, hvac call intake checklist, after hours hvac answering script, hvac phone answering script, hvac price shopper script, hvac emergency call script, hvac booking rate, hvac missed calls"

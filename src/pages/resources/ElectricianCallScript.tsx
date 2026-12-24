@@ -71,7 +71,7 @@ const ElectricianCallScript = () => {
 
     return (
         <ResourceLayout
-            title="Electrician Call Answering Script + Safety Triage Checklist (2026) | RingSnap"
+            title="Electrician Call Answering Script (2026) | RingSnap"
             metaDescription="Free electrician call answering scripts for safety triage, panel upgrades, power outages, and after-hours calls. Includes safety triage checklist and booking benchmarks."
             canonical="/resources/electrician-call-answering-script"
             keywords="electrician call answering script, electrician dispatcher script template, electrical emergency call script, electrical call intake checklist, panel upgrade booking script, power outage call script, electrician answering service, electrical safety triage questions"
